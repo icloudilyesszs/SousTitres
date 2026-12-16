@@ -1,0 +1,9 @@
+SOUS-TITRES FR — anglais -> français en direct sur iPhone
+
+1) Dézippe ce dossier sur ton Mac (ex : Bureau)
+2) Terminal :  cd ~/Desktop/SousTitres && ./build.sh
+3) Installe SousTitres.ipa avec Sideloadly (comme Sonify)
+4) Dans l'appli : 1. Autoriser  2. Ouvrir la fenêtre  3. Commencer la diffusion
+5) Lance ta vidéo : les sous-titres FR s'affichent dans la fenêtre flottante.
+
+Si ça plante à la compilation : copie l'erreur à Claude.
